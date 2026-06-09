@@ -19,15 +19,15 @@ saving_accounts = [
 
 while True:
     print("""
-===== HỆ THỐNG QUẢN LÝ TÀI KHOẢN TIẾT KIỆM TECHBANK =====
-1. Xem danh sách sổ tiết kiệm
-2. Mở sổ tiết kiệm mới
-3. Cập nhật thông tin sổ tiết kiệm
-4. Tất toán hoặc xóa sổ tiết kiệm
-5. Tính lãi dự kiến khi đến hạn
-6. Kiểm tra điều kiện rút trước hạn
-7. Thoát chương trình
-""")
+        ===== HỆ THỐNG QUẢN LÝ TÀI KHOẢN TIẾT KIỆM TECHBANK =====
+        1. Xem danh sách sổ tiết kiệm
+        2. Mở sổ tiết kiệm mới
+        3. Cập nhật thông tin sổ tiết kiệm
+        4. Tất toán hoặc xóa sổ tiết kiệm
+        5. Tính lãi dự kiến khi đến hạn
+        6. Kiểm tra điều kiện rút trước hạn
+        7. Thoát chương trình
+        """)
     choice = input("Nhập lựa chọn của bạn: ")
     print()
     match choice:
